@@ -1,0 +1,8 @@
+{
+  "name": "Remix: A Five Home Care",
+  "description": "Dịch vụ sửa chữa điện nước, thiết bị gia dụng chuyên nghiệp tại Bình Sơn, Quảng Ngãi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
